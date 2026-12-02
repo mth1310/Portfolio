@@ -1,0 +1,268 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+
+body {
+    background-color: #A0BEDA;
+    overflow-x: hidden;
+    margin: 0;
+    color: #34211B;
+    font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #34211B;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 50px;
+}
+
+/* NOM DANS LE HEADER */
+header h1 {
+    color: #A0BEDA;
+    font-family: Georgia, serif;
+    margin: 0;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    color: #A0BEDA;
+    margin-left: 30px;
+    text-decoration: none;
+    font-size: 17px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* TITRES */
+main h1 {
+    position: relative;
+    left: 37px;
+    color: #34211B;
+}
+
+/* IMAGES */
+img {
+    border: 5px solid #34211B;
+}
+
+/* PRÉSENTATION */
+.presentation {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 20px 37px;
+}
+
+.presentation img {
+    width: 180px;
+    height: auto;
+    border: 5px solid #34211B;
+}
+
+.texte-presentation {
+    max-width: 700px;
+    font-size: 20px;
+}
+
+/* BOUTON CV */
+.btn-cv {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #38251f;
+    color: #A0BEDA;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-cv:hover {
+    background-color: #546a7e;
+    transform: scale(1.05);
+}
+
+/* PROJETS */
+#projects figure {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 37px;
+}
+
+#projects img {
+    width: 300px;
+    height: auto;
+}
+
+/* FOOTER */
+footer p {
+    position: relative;
+    left: 37px;
+}
+
+
+
+/* ========================= */
+/* TABLET RESPONSIVE */
+/* ========================= */
+
+@media screen and (max-width: 1024px) {
+
+    /* HEADER */
+    header {
+        padding: 15px 25px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin-left: 15px;
+        font-size: 15px;
+    }
+
+    /* PRESENTATION */
+    .presentation {
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .presentation img {
+        width: 150px;
+    }
+
+    .texte-presentation {
+        font-size: 17px;
+    }
+
+    /* PROJECTS */
+    #projects figure {
+        justify-content: center;
+        padding: 20px;
+    }
+
+    #projects img {
+        width: 42%;
+    }
+}
+
+
+
+@media screen and (max-width: 600px) {
+
+    /* HEADER */
+    header {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    /* NAVIGATION */
+    nav {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        position: static;
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 13px;
+    }
+
+    /* PRESENTATION */
+    .presentation {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .texte-presentation {
+        width: 100%;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    /* PROJECTS */
+    #projects figure {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 15px;
+        gap: 20px;
+    }
+
+    #projects img {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    /* TITLES */
+    main h1 {
+        position: static;
+        text-align: center;
+        font-size: 25px;
+    }
+
+    /* FOOTER */
+    footer p {
+        position: static;
+        text-align: center;
+    }
+}
